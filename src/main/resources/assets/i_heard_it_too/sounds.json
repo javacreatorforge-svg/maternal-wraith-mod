@@ -1,0 +1,62 @@
+{
+  "chase_theme": {
+    "category": "hostile",
+    "subtitle": "subtitle.i_heard_it_too.chase_theme",
+    "sounds": [
+      {
+        "name": "i_heard_it_too:chase_theme",
+        "stream": true
+      }
+    ]
+  },
+  "wraith1": {
+    "category": "hostile",
+    "subtitle": "subtitle.i_heard_it_too.ambient",
+    "sounds": [
+      {
+        "name": "i_heard_it_too:sarah1",
+        "stream": false
+      }
+    ]
+  },
+  "wraith2": {
+    "category": "hostile",
+    "subtitle": "subtitle.i_heard_it_too.ambient",
+    "sounds": [
+      {
+        "name": "i_heard_it_too:sarah2",
+        "stream": false
+      }
+    ]
+  },
+  "wraith3": {
+    "category": "hostile",
+    "subtitle": "subtitle.i_heard_it_too.ambient",
+    "sounds": [
+      {
+        "name": "i_heard_it_too:sarah3",
+        "stream": false
+      }
+    ]
+  },
+  "wraith4": {
+    "category": "hostile",
+    "subtitle": "subtitle.i_heard_it_too.ambient",
+    "sounds": [
+      {
+        "name": "i_heard_it_too:sarah4",
+        "stream": false
+      }
+    ]
+  },
+  "scream": {
+    "category": "hostile",
+    "subtitle": "subtitle.i_heard_it_too.scream",
+    "sounds": [
+      {
+        "name": "i_heard_it_too:scream1",
+        "stream": false
+      }
+    ]
+  }
+}

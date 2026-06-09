@@ -1,0 +1,8 @@
+{
+  "entity.i_heard_it_too.maternal_wraith": "Maternal Wraith",
+  "item.i_heard_it_too.maternal_wraith_spawn_egg": "Maternal Wraith Spawn Egg",
+  "subtitle.i_heard_it_too.ambient": "...a whisper...",
+  "subtitle.i_heard_it_too.scream": "A scream",
+  "subtitle.i_heard_it_too.chase_theme": "She found you",
+  "death.attack.maternal_wraith": "%1$s's stomach got pierced by Maternal Wraith"
+}
